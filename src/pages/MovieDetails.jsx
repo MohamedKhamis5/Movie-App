@@ -14,7 +14,7 @@ const MovieDetails = ({ error, allMovies, loading }) => {
   if (error)
     return (
       <div className="py-5 px-7 bg-[#0F1117] h-dvh flex items-center justify-center">
-        <h2 className="text-red-400 text-xl">{error}</h2>
+        <h2 className="text-[#F5C518] text-xl">{error}</h2>
       </div>
     );
   return (
