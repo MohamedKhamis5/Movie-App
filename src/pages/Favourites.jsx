@@ -13,8 +13,8 @@ const Favourites = ({ error, loading, favourites, toggleFavourite }) => {
       </div>
     );
   return (
-    <div className="bg-[#0F1117] min-h-dvh p-4 sm:p-7 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 sm:gap-8 justify-items-center content-start">
-      <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 justify-items-center">
+    <div className="bg-[#0F1117] min-h-dvh p-4 sm:p-7">
+      <div className="w-full grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 sm:gap-8 xl:gap-12 justify-items-center items-center">
         {favourites.map((movie) => (
           <MovieCard
             key={movie.id}
