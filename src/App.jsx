@@ -7,6 +7,7 @@ import tmdb from "../src/api/tmdb";
 import Movies from "./pages/Movies";
 import Favourites from "./pages/Favourites";
 import MovieDetails from "./pages/MovieDetails";
+import NotFound from "./pages/NotFound";
 const App = () => {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
@@ -102,6 +103,7 @@ const App = () => {
             />
           }
         />
+        <Route path="*" element={<NotFound />} />
       </Routes>
       <Footer />
     </>
